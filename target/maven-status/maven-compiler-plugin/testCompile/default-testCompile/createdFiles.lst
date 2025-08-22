@@ -1,0 +1,14 @@
+TestClasses\BaseClass.class
+Utils\ExtentReportManager.class
+PageObjectModel\InsuranceRegisterPage.class
+PageObjectModel\HomePage.class
+TestClasses\RequestQuotationTestClass.class
+PageObjectModel\RequestQuotationPage.class
+TestClasses\LoginTestClass.class
+TestClasses\RegistrationTestClass.class
+Utils\XLUtility.class
+PageObjectModel\BasePage.class
+Utils\DataProviders.class
+Utils\ExcelUtils.class
+PageObjectModel\InsuranceLoginPage.class
+PageObjectModel\LandingPage.class

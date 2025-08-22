@@ -1,0 +1,16 @@
+14:53:13.608[main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection-Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+14:53:13.629[main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection-Parsing relationship: /xl/worksheets/_rels/sheet2.xml.rels
+14:53:13.689[main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection-Parsing relationship: /_rels/.rels
+14:53:21.804[main] INFO  TestClasses.RegistrationTestClass-All the registered details are entered
+14:53:21.903[main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection-Parsing relationship: /xl/_rels/workbook.xml.rels
+14:53:21.910[main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection-Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+14:53:21.912[main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection-Parsing relationship: /xl/worksheets/_rels/sheet2.xml.rels
+14:53:21.916[main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection-Parsing relationship: /_rels/.rels
+14:53:24.857[main] INFO  TestClasses.RegistrationTestClass-username and password are entered
+14:53:24.904[main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection-Parsing relationship: /xl/_rels/workbook.xml.rels
+14:53:25.010[main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection-Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+14:53:25.017[main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection-Parsing relationship: /xl/worksheets/_rels/sheet2.xml.rels
+14:53:25.042[main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection-Parsing relationship: /_rels/.rels
+14:53:25.418[main] INFO  TestClasses.RegistrationTestClass-entering the details
+14:53:29.475[main] INFO  TestClasses.RegistrationTestClass-Calculated premium is No discount
+Premium: £30000
